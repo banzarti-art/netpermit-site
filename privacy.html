@@ -29,7 +29,7 @@
 <main id="main">
   <div class="wrap">
 <h1>Privacy policy</h1>
-<p class="updated">Effective 30 November 2026. This policy covers the NetPermit app for Android
+<p class="updated">Effective 1 December 2026. This policy covers the NetPermit app for Android
 (<code>com.netpermit.app</code>) and this website.</p>
 
 <div class="plain"><p><strong>The short version.</strong> NetPermit controls which apps on your phone
@@ -47,12 +47,14 @@ address.</p>
   phone, where they are discarded.</li>
   <li>Apps you <strong>allow</strong> connect to the Internet directly. Their traffic does not pass
   through NetPermit and NetPermit cannot see it.</li>
-  <li>The exception is the <strong>tracker engine test</strong>, off unless you turn it on (Settings
-  and more › Advanced diagnostics). While it is on, the traffic of apps you allow passes through
-  NetPermit's engine on your phone on its way to the Internet, instead of going around it, so that
-  the cost of tracker protection in battery and speed can be measured. NetPermit does not read,
-  store or change what that traffic carries, keeps no record of where it goes and sends nothing
-  about it anywhere; it only counts how much data each app used, by day, on your phone.</li>
+  <li>The exception is <strong>Stop trackers</strong>, part of Pro and off unless you turn it on
+  (Tracker Protection, from Home). While it is on, the traffic of apps you allow passes through
+  NetPermit's engine on your phone on its way to the Internet, instead of going around it.
+  NetPermit checks each site name those apps look up against its own list of trackers and refuses
+  the ones on it, so the tracker never receives the connection. It does not read, store or change
+  what the traffic carries, keeps no record of the other places it goes and sends nothing about it
+  anywhere. It counts, on your phone, which trackers it stopped and how often, and how much data
+  each app used, by day.</li>
 </ul>
 <p>NetPermit never reads, stores or changes the content of any connection, and it does not decrypt
 anything.</p>
@@ -71,6 +73,9 @@ anything.</p>
   on Pro. You can delete it, or switch recording off, in the app at any time.</li>
   <li><strong>Counts and history.</strong> How many connection attempts were blocked, and when
   protection was on, off or could not be confirmed.</li>
+  <li><strong>Trackers stopped.</strong> With Stop trackers on: which trackers from NetPermit's list
+  were stopped, how many times, by day, and for which app when Android says. Kept for 30 days on
+  your phone; delete it at any time with "Delete tracker history".</li>
   <li><strong>App usage time, data used by each app, and which app is open</strong>, only if you
   choose to grant Android's Usage Access permission. It is optional. NetPermit uses it to show how
   long apps were used and how much data each used (Android's own count, read on the phone when you
