@@ -1,32 +1,32 @@
 /* NetPermit public pages. No external fonts, scripts or trackers: nothing on these pages contacts
    anyone but the server they are read from. */
 :root {
-  --bg: #F8FBF9;
+  --bg: #F4F6F9;
   --surface: #FFFFFF;
-  --surface-2: #EDF3EF;
-  --ink: #18201E;
-  --muted: #4D6058;
-  --line: #D6E0DB;
-  --brand: #102F2B;
+  --surface-2: #EEF1F5;
+  --ink: #181C22;
+  --muted: #4A5565;
+  --line: #D9DFE7;
+  --brand: #0B2E5C;
   --brand-ink: #FFFFFF;
-  --accent: #176B55;
-  --mint: #A7F3D0;
+  --accent: #2F7DE1;
+  --mint: #DCEAFD;
   --warn-bg: #FFF4DD;
   --warn-ink: #6B4300;
   --radius: 18px;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0E1513;
-    --surface: #151D1A;
-    --surface-2: #1A2520;
-    --ink: #E1EAE6;
-    --muted: #B8C9C0;
-    --line: #2B3833;
-    --brand: #A7F3D0;
-    --brand-ink: #0B2420;
-    --accent: #8ADDBB;
-    --mint: #164B42;
+    --bg: #0F1318;
+    --surface: #171C22;
+    --surface-2: #1C222A;
+    --ink: #E1E6EC;
+    --muted: #B9C3CF;
+    --line: #2B333D;
+    --brand: #9EC3FF;
+    --brand-ink: #0B2E5C;
+    --accent: #9EC3FF;
+    --mint: #1D4478;
     --warn-bg: #3A2C0F;
     --warn-ink: #F1C477;
   }
@@ -66,8 +66,8 @@ p, li { max-width: 68ch; }
 .hero h1 { color: var(--brand-ink); }
 .hero p { color: var(--brand-ink); opacity: .92; font-size: 20px; margin: 0 0 18px; }
 .hero .note { font-size: 16px; opacity: .85; margin: 0; }
-.pill { display: inline-block; background: var(--mint); color: #0B2420; font-weight: 600; font-size: 14px; padding: 5px 12px; border-radius: 999px; }
-@media (prefers-color-scheme: dark) { .pill { color: #D4F5E7; } }
+.pill { display: inline-block; background: var(--mint); color: #0B2E5C; font-weight: 600; font-size: 14px; padding: 5px 12px; border-radius: 999px; }
+@media (prefers-color-scheme: dark) { .pill { color: #DCEAFD; } }
 
 .gallery { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin: 6px 0 30px; }
 .gallery img { width: 100%; height: auto; display: block; border-radius: 22px; border: 1px solid var(--line); }
